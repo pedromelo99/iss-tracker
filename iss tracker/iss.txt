@@ -1,0 +1,14 @@
+Ha atualmente 10 astronautas na ISS: 
+
+Sergey Prokopyev - A bordo
+Dmitry Petelin - A bordo
+Frank Rubio - A bordo
+Fei Junlong - A bordo
+Deng Qingming - A bordo
+Zhang Lu - A bordo
+Stephen Bowen - A bordo
+Warren Hoburg - A bordo
+Sultan Alneyadi - A bordo
+Andrey Fedyaev - A bordo
+
+Sua latitude / longitude atual e: [-7.9408, -34.8731]
